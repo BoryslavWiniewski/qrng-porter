@@ -1,0 +1,8 @@
+-e ../quantum-rng[sim]   # the quantum-rng library (or: quantum-rng @ git+https://github.com/<you>/quantum-rng)
+numpy
+libcst>=1.1
+requests
+qiskit>=1.2
+qiskit-ibm-runtime>=0.30
+qiskit-aer>=0.15
+pytest

@@ -1,0 +1,6 @@
+# ported third-party repos live here; each is published as its own fork
+ports/
+demo_output/
+__pycache__/
+*.pyc
+.pytest_cache/
